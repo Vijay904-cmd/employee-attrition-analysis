@@ -1,15 +1,9 @@
-# Employee Attrition Data Analysis
+# Employee Attrition Analysis
 
-## Project Overview
-This project explores the IBM HR Analytics Employee Attrition dataset to identify key factors driving employee turnover.
+## Setup & Requirements
+1. Install dependencies: `pip install pandas numpy matplotlib jupyter streamlit`
 
-## Folder Structure
-- `data/`: Contains the raw CSV dataset (`WA_Fn-UseC_-HR-Employee-Attrition.csv`).
-- `notebooks/`: Contains Jupyter notebooks for data inspection and analysis.
-
-## Business Questions
-1. Which department and job role experience the highest rate of employee attrition?
-2. How does monthly income compare between employees who left the company and those who stayed?
-3. Does working overtime significantly increase the likelihood of employee turnover?
-4. At what stage of their tenure are employees most likely to leave?
-5. How do distance from home and business travel correlate with attrition?
+## How to Run
+1. Open `notebooks/week1_day5_analysis.ipynb` and run all cells to generate `clean_data.csv` and save charts to `reports/figures/`.
+2. Open `notebooks/week1_day5_analysis.html` in any browser to view the full report.
+3. (Bonus) Run `streamlit run app.py` to view the interactive dashboard.
